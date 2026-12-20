@@ -1,0 +1,11 @@
+ticket_id,customer_complaint,category,priority,status
+101,Internet disconnecting repeatedly,Connectivity,High,Open
+102,Unable to access my account,Account,Medium,Open
+103,Payment deducted twice,Billing,High,Resolved
+104,Internet speed is extremely slow,Connectivity,Medium,Open
+105,Router stopped working,Technical,High,Open
+106,Unable to reset my password,Account,Low,Open
+107,Monthly bill is incorrect,Billing,Medium,Open
+108,Internet disconnects every evening,Connectivity,High,Open
+109,Application keeps crashing,Technical,Medium,Open
+110,Refund not received,Billing,High,Open 
