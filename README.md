@@ -23,7 +23,7 @@ The project demonstrates how Python, data processing and Natural Language Proces
 
 ### Main Dashboard
 
-![OpsPilot AI Dashboard](./dashboard.png)
+![OpsPilot AI Dashboard](./dashboard)
 
 ## 🛠️ Technology Stack
 
