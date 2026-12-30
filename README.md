@@ -19,6 +19,11 @@ The project demonstrates how Python, data processing and Natural Language Proces
 - **Escalation Reports:** Generates structured escalation summaries.
 
 ---
+## 📸 Application Preview
+
+### Main Dashboard
+
+![OpsPilot AI Dashboard](screenshots/dashboard.png)
 
 ## 🛠️ Technology Stack
 
